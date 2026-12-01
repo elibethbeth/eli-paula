@@ -7,11 +7,11 @@ nav:
   - Inici: index.md
   - Miembros: miembros.md
   - Contacte: contacte.md
-  - Serveis: els_nostres_serveis.md
+  - Serveis: serveis.md
   - Objectius: objectius.md
-  - Web: funcionament_web.md
-  - Solucions: les-nostres_solucions.md
-  - Gestió de Serveis: gestio_de_reserves.md
+  - Web: funcionament.md.md
+  - Solucions: solucions.md
+  - Gestió de Serveis: gestioReserves.md
   - Index: index.md
-  - Taller IA: taller_ia.md
-  - Tecnologies utilitzades: tecnologies_utilitzades.md
+  - Taller IA: taller.md
+  - Tecnologies utilitzades: tecnologies.md
